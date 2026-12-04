@@ -75,6 +75,6 @@ PCA was used to reduce the selected features into two principal components. The 
 - **Low Risk Users:** Maintain engagement through personalized content and regular updates.
 - **High Usage Users:** Provide loyalty rewards and premium subscription offers.
 
-## 📋 Project Result
+## 📋 Project Results
 
 Successfully segmented 50,000 users into four behavioral groups, providing meaningful insights for targeted marketing, customer engagement, and retention strategies.
